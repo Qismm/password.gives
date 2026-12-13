@@ -61,6 +61,32 @@ body {
   margin-bottom: 14px;
 }
 
+.tg-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 380px;
+  margin: 0 auto 16px;
+  padding: 10px 16px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: all .2s;
+}
+.tg-btn:hover {
+  background: rgba(255,255,255,.14);
+  border-color: rgba(255,255,255,.3);
+  box-shadow: 0 0 12px rgba(255,255,255,.08);
+}
+.tg-btn svg { flex-shrink: 0; }
+
 .streams-ad {
   display: flex;
   align-items: center;
